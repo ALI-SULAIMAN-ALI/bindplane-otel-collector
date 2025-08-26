@@ -3,7 +3,7 @@ module github.com/observiq/bindplane-otel-collector/receiver/routereceiver
 go 1.23.8
 
 require (
-	github.com/stretchr/testify v1.10.0
+	github.com/stretchr/testify v1.11.0
 	go.opentelemetry.io/collector/component v1.29.0
 	go.opentelemetry.io/collector/consumer v1.29.0
 	go.opentelemetry.io/collector/pdata v1.29.0
