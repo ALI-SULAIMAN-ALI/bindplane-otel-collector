@@ -15,7 +15,7 @@ require (
 	go.opentelemetry.io/collector/processor v1.29.0
 	go.opentelemetry.io/collector/processor/processorhelper v0.123.0
 	go.opentelemetry.io/collector/processor/processortest v0.123.0
-	go.uber.org/zap v1.27.0
+	go.uber.org/zap v1.27.1
 )
 
 require (
