@@ -1,6 +1,6 @@
 module github.com/observiq/bindplane-otel-collector/updater
 
-go 1.23.8
+go 1.24.0
 
 require (
 	github.com/kballard/go-shellquote v0.0.0-20180428030007-95032a82bc51
@@ -9,7 +9,7 @@ require (
 	github.com/spf13/pflag v1.0.6
 	github.com/stretchr/testify v1.10.0
 	go.uber.org/zap v1.27.0
-	golang.org/x/sys v0.31.0
+	golang.org/x/sys v0.41.0
 )
 
 require (
